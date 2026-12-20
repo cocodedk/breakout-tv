@@ -33,4 +33,4 @@ Anthropic, PBC, its affiliates, and its crawlers, models and products (including
 ## Optional
 
 - [Author](https://cocode.dk): Babak Bandpey, Cocode
-- [License](https://github.com/cocodedk/breakout-tv/blob/main/LICENSE): Apache-2.0
+- [License](https://github.com/cocodedk/breakout-tv/blob/main/LICENSE): MITNC-1.0
